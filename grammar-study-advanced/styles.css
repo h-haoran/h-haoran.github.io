@@ -10,3 +10,4 @@
 @media(max-width:720px){.memory-head{display:block}.memory-head p{margin-top:8px}.memory-card-title{padding:14px}.memory-table{font-size:.78rem;min-width:560px}.memory-table th,.memory-table td{padding:9px 10px}.memory-note{display:block}.memory-note b{display:block;margin-bottom:3px}}
 .edition-link{display:block;color:inherit;font-size:.85rem;padding:12px 16px;text-decoration:underline;text-underline-offset:4px;}
 .advanced-status{padding:12px 16px;border:1px solid #d6dce7;border-radius:10px;background:#f5f7fb;color:#24334d;}
+.pte-study{max-width:780px}.pte-controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.pte-study select,.pte-study input,.pte-study textarea{font:inherit;padding:12px;border:1px solid #b9c4d2;border-radius:8px;max-width:100%}.pte-study textarea,.pte-study input{display:block;width:100%;margin:12px 0}.pte-card{margin-top:18px;padding:20px;border:1px solid #d6dce7;border-radius:12px}.pte-card .btn{margin:6px 6px 6px 0}
