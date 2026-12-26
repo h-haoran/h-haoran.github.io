@@ -99,7 +99,7 @@ const pteUnits = [
 
 for (const unit of pteUnits) {
  const questions=unit.questions.map(args=>q(...args));
- COURSE.push({...unit,no:String(COURSE.length+1).padStart(2,'0'),phase:'階段七 · PTE Academic 學術英語',level:'PTE A2–B2',rules:unit.sections.map(s=>s.intro),examples:unit.sections.flatMap(s=>s.examples),words:unit.words.map(w=>w.slice(0,2)),memory:[{title:'學術詞彙與搭配',columns:['單字','詞類與意思','搭配','例句'],rows:unit.words}],qs:questions.slice(0,4),advancedQs:questions.slice(4)});
+ COURSE.push({...unit,no:String(COURSE.length+1).padStart(2,'0'),phase:'階段八 · PTE Academic 學術英語',level:'PTE A2–B2',rules:unit.sections.map(s=>s.intro),examples:unit.sections.flatMap(s=>s.examples),words:unit.words.map(w=>w.slice(0,2)),memory:[{title:'學術詞彙與搭配',columns:['單字','詞類與意思','搭配','例句'],rows:unit.words}],qs:questions.slice(0,4),advancedQs:questions.slice(4)});
 }
 
 const PTE_VOCAB = pteUnits.flatMap(unit=>unit.words.map(([word,meaning,collocation,example])=>({word,meaning,collocation,example,topic:unit.title})));
