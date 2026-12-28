@@ -1,5 +1,13 @@
 const Explain=(()=>{
  const guides=[
+  {match:/主詞核心|特殊主詞|並列主詞|數量片語|主詞與動詞一致/,name:'主詞與動詞一致',steps:['找出主詞的核心名詞，略過中間的修飾片語。','確認核心是單數還是複數；注意 each、one of 與 a number of。','依主詞及句子的時間選擇動詞形式。'],pitfall:'The number of students 配單數，a number of students 配複數。'},
+  {match:/名詞子句|嵌入問句|嵌入式問句|that 子句|what 子句|whether 子句/,name:'名詞子句',steps:['判斷完整子句在大句中的文法功能。','依陳述、是非問題或疑問詞內容選擇 that、whether/if 或 wh。','檢查子句內是否使用直述句語序。'],pitfall:'I know where she lives. 嵌入問句不使用 where does she live 的語序。'},
+  {match:/分詞構句|懸垂分詞|完成分詞|現在分詞|關係子句簡化|^過去分詞$/,name:'分詞與簡化結構',steps:['找出分詞所修飾的名詞，或分詞構句的邏輯主詞。','判斷主動、被動或較早完成的關係。','主動常用 V-ing，被動常用過去分詞；先完成的主動動作用 having + 過去分詞。'],pitfall:'Walking to class, I saw rain. walking 的執行者必須是 I。'},
+  {match:/假設語氣|第二條件句|第三條件句|^wish$/,name:'假設語氣',steps:['確認假設指現在、未來還是過去。','現在或未來的較不可能假設常用 if + 過去式；過去反事實用 if + had + 過去分詞。','依時間選擇 would + 原形或 would have + 過去分詞。'],pitfall:'I wish I knew the answer 表達現在的願望；I wish I had known 表達對過去的遺憾。'},
+  {match:/名詞化|詞形轉換|複合名詞片語|^名詞片語$|^修飾語$/,name:'名詞化與名詞片語',steps:['找出核心名詞及其修飾語。','判斷空格需要名詞、形容詞還是副詞。','檢查限定詞、介系詞搭配，以及主詞核心的單複數。'],pitfall:'The rapid development of technology 中 development 是名詞，rapid 是形容詞。'},
+  {match:/平行結構|比較對象|強調句|倒裝/,name:'平行與強調結構',steps:['辨認並列或比較的成分，確認文法形式一致。','若有 It is/was ... that/who，找出被強調的成分。','否定或限制副詞置首時，檢查主句是否需要助動詞倒裝。'],pitfall:'Rarely do we see such results. do 後使用原形 see。'},
+  {match:/時態轉換|報導動詞|間接引述|學術轉述|學術語氣/,name:'間接引述與學術轉述',steps:['確認報導者、時間和原句意思。','依 say、tell、ask 或 advise 的搭配選擇結構。','根據語境決定是否調整代名詞、時態與時間詞。'],pitfall:'過去報導動詞後常有時態回移；仍有效的事實可保留現在式。'},
+  {match:/^讓步$|^原因$|^目的$|^結果$|^條件$/,name:'副詞子句與連接結構',steps:['先判斷原因、讓步、目的、結果或條件。','檢查空格後是完整子句還是名詞片語。','選擇相符的連接詞或介系詞。'],pitfall:'Despite the rain 與 although it rained 表達相近意思，後接的文法結構不同。'},
   {match:/時|過去|現在|未來|完成|進行|used to|經歷|持續/,name:'時態判斷',steps:['先圈出時間詞或上下文時間點。','判斷動作是習慣、進行過程、完成結果還是已結束事件。','再依主詞選擇助動詞或動詞形式。'],pitfall:'不要只靠單一「提示詞」機械式地選擇時態；先確認動作與時間參照點的關係。'},
   {match:/have got|has got|haven’t got|hasn’t got/,name:'have got 表示擁有',steps:['先確認 have got 在此表示「擁有」。','依主詞選擇 have got 或 has got。','提問時把 have / has 移到主詞前，got 保持不變。'],pitfall:'普通 have 用 do / does 提問；have got 直接移動 have / has，不要混成 Does she have got...?。'},
   {match:/疑問|do|does|簡短回答|否定|語序/,name:'現在式疑問與否定',steps:['先判斷原句使用 be 還是一般動詞。','be 直接加 not 或移到主詞前；一般動詞使用 do / does。','出現 does 後，主要動詞恢復原形。'],pitfall:'不要重複標記第三人稱：應寫 Does she work，不寫 Does she works。'},

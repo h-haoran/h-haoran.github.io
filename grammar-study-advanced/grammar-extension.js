@@ -8,27 +8,27 @@ const grammarExtension = [
   ],
   words:[['quantity','n. 數量'],['majority','n. 多數'],['each','det. 每一個'],['neither','conj./pron. 兩者皆不']],
   questions:[
-   ['The quality of these products ___ improved.','have|has|are|were',1,'quality 是單數核心。','主詞核心'],
+   ['The quality of these products ___ improved significantly since 2020.','have|has|are|were',1,'quality 是單數核心；since 2020 提示現在完成式。','主詞核心'],
    ['One of the reasons ___ the cost.','are|is|have|were',1,'one 是單數。','主詞核心'],
    ['Every student ___ access to the library.','have|has|are having|haves',1,'every student 配單數。','特殊主詞'],
    ['The teacher and the assistant ___ present.','is|am|are|be',2,'兩位獨立的人，複數。','並列主詞'],
    ['A number of researchers ___ working on the project.','is|are|has|was',1,'a number of 表示許多，配複數。','數量片語'],
    ['The number of applicants ___ risen.','have|has|are|were',1,'the number 是單數。','數量片語'],
    ['Neither the manager nor the employees ___ available.','is|are|has|be',1,'較靠近動詞的是 employees。','並列主詞'],
-   ['Each of the samples ___ tested separately.','were|have|was|are',2,'each 為單數。','特殊主詞']
+   ['Yesterday, each of the samples ___ tested separately.','were|have|was|are',2,'each 為單數。','特殊主詞']
   ]
  },
  {
   id:'grammar-noun-clauses',title:'名詞子句與嵌入式問句',focus:'that、whether、wh 子句作名詞成分',
   sections:[
-   section('1. that 名詞子句','整個子句可以作主詞、受詞或補語。',['that 引導陳述內容，子句內維持直述句語序。','作動詞受詞的 that 常可省略。','作主詞的 that 子句通常不省略 that。'],[['I believe that the plan will work.','子句作 believe 的受詞。'],['That costs are rising is clear.','子句作主詞。'],['The problem is that we lack data.','子句作主詞補語。']]),
-   section('2. whether 與 wh 名詞子句','嵌入問句在大句中作名詞成分。',['whether / if 引導是否；whether 可用在介系詞後。','wh 子句用直述句語序，不加問句 do/does/did。','what 可代表「所……的事物」；that 只引導內容。'],[['We discussed whether the plan was feasible.','whether 表示是否。'],['I know where she works.','she works 為直述句語序。'],['What he said was important.','what he said 整體作主詞。']])
+   section('1. that 名詞子句','整個子句可以作主詞、受詞或補語。',['that 引導陳述內容，子句內維持直述句語序。','作動詞受詞的 that 常可省略。','作主詞的 that 子句通常不省略 that。'],[['I believe that the plan will work.','子句作 believe 的受詞。'],['That costs are rising is clear.','子句作主詞；正式語體中常見，也可寫 It is clear that costs are rising。'],['The problem is that we lack data.','子句作主詞補語。']]),
+   section('2. whether 與 wh 名詞子句','嵌入問句在大句中作名詞成分。',['whether / if 引導是否；whether 可用在介系詞後。','wh 子句一般使用直述句語序，不使用直接問句的 do/does/did 倒裝；wh 本身作主詞時直接接動詞。','what 可代表「所……的事物」；that 只引導內容。'],[['We discussed whether the plan was feasible.','whether 表示是否。'],['I know where she works.','she works 為直述句語序。'],['What he said was important.','what he said 整體作主詞。'],['I wonder who called.','who 本身作主詞。'],['I know that he spoke.','that 引導完整的陳述內容。']])
   ],
   words:[['feasible','adj. 可行的'],['claim','v./n. 聲稱'],['whether','conj. 是否'],['uncertain','adj. 不確定的']],
   questions:[
    ['The report suggests ___ demand will rise.','what|that|whether or|where is',1,'that 引導陳述內容。','that 子句'],
    ['I do not know where ___.','does she live|she lives|lives she|she does lives',1,'嵌入問句用直述句語序。','嵌入問句'],
-   ['___ he said was surprising.','That|What|Whether or|Where is',1,'what he said 表示他所說的話。','what 子句'],
+   ['___ he said about the cost was surprising.','That|What|Whether or|Where is',1,'what he said 表示他所說的話。','what 子句'],
    ['The question is ___ the method is reliable.','that what|whether|what is|does',1,'whether 表示是否。','whether 子句'],
    ['We are uncertain about ___ the data are accurate.','that|whether|if does|what are',1,'介系詞 about 後用 whether。','whether 子句'],
    ['選出作主詞的名詞子句。','The man who called is here.|That the experiment failed is unfortunate.|She works where I live.|The book is red.',1,'That the experiment failed 是主詞。','名詞子句'],
@@ -40,7 +40,7 @@ const grammarExtension = [
   id:'grammar-adverbial',title:'進階副詞子句與邏輯關係',focus:'原因、讓步、目的、結果及條件',
   sections:[
    section('1. 讓步與原因','區分完整子句和名詞片語。',['although / even though + 主詞與動詞。','despite / in spite of + 名詞或動名詞。','because + 子句；because of / due to + 名詞片語。'],[['Although it rained, we continued.','although 後完整子句。'],['Despite the rain, we continued.','despite 後名詞。'],['The train was delayed because of heavy rain.','because of 後名詞片語。']]),
-   section('2. 目的、結果與條件','依邏輯關係選擇連接結構。',['so that + 子句表示目的；so ... that 表示程度造成結果。','such + 名詞片語 + that 表示結果。','unless 表示 if ... not；as long as 表示只要。'],[['She spoke slowly so that everyone could understand.','目的。'],['The lecture was so long that we felt tired.','程度與結果。'],['You can borrow the book as long as you return it.','條件。']])
+   section('2. 目的、結果與條件','依邏輯關係選擇連接結構。',['so that + 子句表示目的；so ... that 表示程度造成結果。','such + 名詞片語 + that 表示結果。','unless 表示 if ... not；as long as 表示只要。'],[['She spoke slowly so that everyone could understand.','目的。'],['The lecture was so long that we felt tired.','程度與結果。'],['You can borrow the book as long as you return it.','條件。'],['It was such a useful book that I bought a copy.','such + a + 形容詞 + 單數可數名詞。'],['You cannot enter unless you have a ticket.','unless = if you do not。']])
   ],
   words:[['despite','prep. 儘管'],['unless','conj. 除非'],['whereas','conj. 然而'],['consequently','adv. 因此']],
   questions:[
@@ -62,21 +62,21 @@ const grammarExtension = [
   ],
   words:[['collect','v. 蒐集'],['publish','v. 發表'],['reduce','v. 減少'],['identify','v. 辨識']],
   questions:[
-   ['Students ___ for the exam should arrive early.','registering|registered by them|register|to registered',0,'students 主動報名。','現在分詞'],
-   ['The report ___ last month is available online.','publishing|published|publish|was publish',1,'report 被發表。','過去分詞'],
+   ['Students ___ for the exam online right now should check their details.','registering|register|are register|to registered',0,'students 主動報名。','現在分詞'],
+   ['The report ___ by the research team last month is available online.','publishing|published|publish|was publish',1,'report 被發表。','過去分詞'],
    ['The woman who is speaking is our lecturer. 簡化後？','The woman spoken is our lecturer.|The woman speaking is our lecturer.|The woman speaks is our lecturer.|The woman speak is our lecturer.',1,'主動關係子句簡化為 speaking。','關係子句簡化'],
    ['___ the results, the researchers wrote a summary.','Analyse|Analysing|Analysed by|To analysed',1,'researchers 主動分析。','分詞構句'],
    ['___ in 2005, the building is still in use.','Building|Built|Build|Being build',1,'building 被建造。','分詞構句'],
-   ['___ the assignment, she submitted it online.','Having completed|Having complete|Completed by|Has completed',0,'having completed 表示先完成。','完成分詞'],
+   ['___ the assignment the previous evening, she submitted it online the next morning.','Having completed|Having complete|Completed by|Has completed',0,'having completed 表示先完成。','完成分詞'],
    ['哪句避免懸垂分詞？','Walking to class, the rain started.|Walking to class, I saw dark clouds.|Walking to class, the road was wet.|Walking to class, the bell rang.',1,'walking 的執行者為 I。','懸垂分詞'],
    ['The samples ___ by the laboratory were contaminated.','testing|tested|test|to testing',1,'samples 是被檢驗者。','過去分詞']
   ]
  },
  {
-  id:'grammar-perfect-advanced',title:'完成進行式與過去完成式',focus:'持續時間、先後順序與時間參照點',
+  id:'grammar-perfect-advanced',title:'進階完成式：現在、過去與未來',focus:'持續時間、先後順序與時間參照點',
   sections:[
    section('1. 現在完成進行式','have / has been + V-ing 強調持續的動作或近期活動。',['for + 時間長度；since + 起點。','靜態動詞通常使用現在完成式。','現在完成式可著重結果或數量，完成進行式著重活動過程。'],[['I have been waiting for an hour.','強調持續等待。'],['She has written three pages.','強調完成的數量。'],['We have known each other since 2018.','know 通常不用進行式。']]),
-   section('2. 過去完成式與未來完成式','比較兩個時間點。',['had + 過去分詞表示某過去參照點以前的動作。','had been + V-ing 強調此前持續的過程。','will have + 過去分詞表示未來某時間以前的完成。'],[['The train had left when we arrived.','火車先離開。'],['She had been studying for hours before the test.','考前持續學習。'],['By Friday, I will have finished the report.','週五前完成。']])
+   section('2. 過去完成式與未來完成式','比較兩個時間點。',['had + 過去分詞表示某過去參照點以前的動作。','had been + V-ing 強調此前持續的過程。','will have + 過去分詞表示未來某時間以前的完成；will have been + V-ing 強調到未來參照點的持續時間。'],[['The train had left when we arrived.','火車先離開。'],['She had been studying for hours before the test.','考前持續學習。'],['By next July, I will have been working here for five years.','未來完成進行式：到未來參照點時已持續五年。'],['By Friday, I will have finished the report.','週五前完成。']])
   ],
   words:[['previously','adv. 先前'],['duration','n. 持續時間'],['ongoing','adj. 持續的'],['deadline','n. 截止期限']],
   questions:[
@@ -93,7 +93,7 @@ const grammarExtension = [
  {
   id:'grammar-conditionals',title:'假設語氣與進階條件句',focus:'第二、第三條件句與 wish',
   sections:[
-   section('1. 與現在事實相反的假設','if + 過去式，would + 原形，表現假設與現實的距離。',['be 常用 were，尤其是 If I were you。','could / might 可表示能力或可能性。','wish + 過去式表示希望目前情況不同。'],[['If I had more time, I would study abroad.','假設現在有更多時間。'],['If I were you, I would apply.','給建議。'],['I wish I knew the answer.','希望現在知道答案。']]),
+   section('1. 現在或未來的假設','if + 過去式，would + 原形，表示現在的反事實或未來較不可能的假設。',['be 常用 were，尤其是 If I were you。','could / might 可表示能力或可能性。','wish + 過去式表示希望目前情況不同。'],[['If I had more time, I would study abroad.','假設現在有更多時間。'],['If I won the competition tomorrow, I would celebrate.','也可表達未來較不可能的假設。'],['If I were you, I would apply.','給建議。'],['I wish I knew the answer.','希望現在知道答案。']]),
    section('2. 與過去事實相反的假設','if + had + 過去分詞，would have + 過去分詞。',['用於想像另一種過去結果。','wish + 過去完成式表示對過去的遺憾。','先判斷假設時間，再選形式。'],[['If she had studied, she would have passed.','過去未發生的假設。'],['We could have arrived earlier if we had left at six.','假設過去的可能結果。'],['I wish I had saved the file.','對過去的遺憾。']])
   ],
   words:[['hypothetical','adj. 假設的'],['regret','n./v. 遺憾'],['alternative','n. 替代方案'],['otherwise','adv. 否則']],
@@ -111,7 +111,7 @@ const grammarExtension = [
  {
   id:'grammar-nominalisation',title:'學術文法：名詞化與複合名詞片語',focus:'詞形轉換、修飾語與學術句型',
   sections:[
-   section('1. 名詞化','將動作或性質用名詞表達，適合學術摘要。',['動詞 → 名詞：develop → development；analyse → analysis。','形容詞 → 名詞：accurate → accuracy；significant → significance。','名詞化後重新安排限定詞與介系詞。'],[['The economy developed rapidly. → The rapid development of the economy.','develop 變 development，副詞 rapidy 變形容詞 rapid。'],['Researchers analysed the data. → The analysis of the data.','analyse 變 analysis。'],['The results are accurate. → The accuracy of the results.','accurate 變 accuracy。']]),
+   section('1. 名詞化','將動作或性質用名詞表達，適合學術摘要。',['動詞 → 名詞：develop → development；analyse → analysis。','形容詞 → 名詞：accurate → accuracy；significant → significance。','名詞化後重新安排限定詞與介系詞。'],[['The economy developed rapidly. → The rapid development of the economy.','develop 變 development，副詞 rapidly 變形容詞 rapid。'],['Researchers analysed the data. → The analysis of the data.','analyse 變 analysis。'],['The results are accurate. → The accuracy of the results.','accurate 變 accuracy。']]),
    section('2. 複合名詞片語','先找核心名詞，再閱讀前後修飾。',['形容詞與名詞修飾語通常放在核心名詞之前。','介系詞片語、分詞、關係子句可放在核心名詞之後。','避免不必要的名詞化，確保句意清楚。'],[['A significant increase in energy prices.','核心為 increase。'],['The research findings published last year.','核心 findings，published 片語修飾。'],['The long-term effects of air pollution.','核心 effects，of 片語補充對象。']])
   ],
   words:[['development','n. 發展'],['accuracy','n. 準確性'],['significance','n. 重要性'],['evaluation','n. 評估']],
@@ -129,7 +129,7 @@ const grammarExtension = [
  {
   id:'grammar-parallel',title:'平行結構、比較與強調',focus:'並列一致、比較對象與倒裝',
   sections:[
-   section('1. 平行結構','同一層級的並列成分應有一致的文法形式。',['and / or 連接同類詞或片語。','both ... and、either ... or、not only ... but also 需保持平行。','比較的對象應屬同一類。'],[['She enjoys reading, writing and painting.','三個動名詞平行。'],['The course is both useful and affordable.','兩個形容詞平行。'],['The population of Taipei is larger than that of the town.','比較兩地人口。']]),
+   section('1. 平行結構','同一層級的並列成分應有一致的文法形式。',['and / or 連接同類詞或片語。','both ... and、either ... or、not only ... but also 需保持平行。','比較的對象應屬同一類。'],[['She enjoys reading, writing and painting.','三個動名詞平行。'],['The course is both useful and affordable.','兩個形容詞平行。'],['The population of Taipei is larger than that of the town.','比較兩地人口。'],['She aims to collect data, analyse results and draw conclusions.','共享 to 的三個原形動詞平行。'],['The policy aims not only to reduce waste but also to improve efficiency.','兩個 to 不定詞平行。']]),
    section('2. 強調與否定詞倒裝','正式語篇中可用特定結構強調資訊。',['It is / was ... that / who ... 為強調句。','Never、Rarely、Not until 等否定或限制副詞置於句首時常用助動詞倒裝。','一般直述句保持主詞在動詞前。'],[['It was Mia who presented the report.','強調 Mia。'],['Rarely do we see such results.','Rarely 置首，do 倒裝。'],['Not until Friday did we receive the results.','主句 did 倒裝。']])
   ],
   words:[['parallel','adj. 平行的'],['contrast','n./v. 對比'],['emphasise','v. 強調'],['rarely','adv. 很少']],
@@ -148,7 +148,7 @@ const grammarExtension = [
   id:'grammar-reported',title:'間接引述與學術轉述',focus:'報導動詞、時態轉換與語氣',
   sections:[
    section('1. 直接與間接引述','轉述時依語境調整代名詞、時間和時態。',['過去報導動詞後，現在式常移為過去式，will 常移為 would。','若內容仍為事實，可保留現在式。','say + that 子句；tell + 人 + that 子句。'],[['She said, “I am busy.” → She said that she was busy.','代名詞與時態調整。'],['He told me that he would arrive later.','tell 後有受詞 me。'],['The teacher said that water boils at 100°C.','客觀事實可保留現在式。']]),
-   section('2. 學術報導動詞','報導動詞可表示證據強度與作者立場。',['suggest、indicate 表示提示或顯示；claim 表示聲稱。','report、state、argue 後常接 that 子句。','ask + 人 + whether / wh 子句；advise + 人 + to do。'],[['The study suggests that sleep affects learning.','審慎描述研究結果。'],['The author argues that policy changes are needed.','轉述作者主張。'],['She asked whether the results were reliable.','間接問句。']])
+   section('2. 學術報導動詞','報導動詞可表示證據強度與作者立場。',['suggest、indicate 表示提示或顯示；claim 表示聲稱。','report、state、argue 後常接 that 子句。','ask + 人 + whether / wh 子句；advise + 人 + to do。'],[['The study suggests that sleep affects learning.','審慎描述研究結果。'],['The author argues that policy changes are needed.','轉述作者主張。'],['She asked whether the results were reliable.','間接問句。'],['The doctor advised me to rest.','advise + 人 + to do。']])
   ],
   words:[['report','v./n. 報告'],['suggest','v. 顯示；建議'],['argue','v. 主張'],['state','v. 陳述']],
   questions:[
